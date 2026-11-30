@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Rules plugin",
+    "description": "Writes global rules into every model request at the highest prompt priority, for every model. Open Settings → Rules to enter one rule per line; the rules apply to every session, subagent, and model in this profile, and saving takes effect immediately. The rules_manage tool can also read and edit them when the user asks. This is prompt-level enforcement: the plugin guarantees the rules enter each request, but cannot override the model's own safety policy."
+  }
+}
