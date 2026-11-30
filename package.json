@@ -1,0 +1,47 @@
+{
+  "name": "dsh-plugin-rules",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness plugin: write global rules that are injected into every model request at the highest prompt priority.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "dsh-plugin",
+    "rules",
+    "system-prompt",
+    "agent"
+  ],
+  "author": "3878146812-cloud",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/3878146812-cloud/dsh-plugin-rules.git"
+  },
+  "homepage": "https://github.com/3878146812-cloud/dsh-plugin-rules#readme",
+  "bugs": {
+    "url": "https://github.com/3878146812-cloud/dsh-plugin-rules/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": { "patch": "./cordis.patch.yml" },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-settings"]
+    }
+  }
+}
