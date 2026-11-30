@@ -1,6 +1,20 @@
 # 规则插件 / Rules plugin
 
+[中文](README.md) | [English](README.en.md)
+
 把用户写入的全局规则注入每一次模型请求，放在系统提示的最前面，并在提示末尾再强调一次。规则保存在当前 Profile，对该 Profile 下的所有会话、子代理、工具调用和模型生效；不因模型提供方或模型名称而改变。
+
+## 安装
+
+通过 DeepSeek Harness 本身安装，不要手工拷贝文件。
+
+1. 打开 DSH Web UI 的「**插件**」面板。
+2. 按包名安装 bundle：
+   - 来自 npm：`dsh-plugin-rules`
+   - 或来自本仓库
+3. 启用后打开「**设置 → 规则**」。
+
+在会话里也可以让模型调用 `plugin_manager` 工具，`install_bundle` 的 `target` 填同一个包名。
 
 ## 使用
 
