@@ -1,0 +1,3 @@
+﻿- insert:
+    - id: rules-plugin
+      name: 'dsh-plugin-rules'
